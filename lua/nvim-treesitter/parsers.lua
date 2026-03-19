@@ -243,6 +243,14 @@ return {
     maintainers = { '@stsewd' },
     tier = 2,
   },
+  concerto = {
+    install_info = {
+      revision = '77ae6b94eb0e249d1e5738c60eceed790c27563b',
+      url = 'https://github.com/accordproject/concerto-tree-sitter',
+    },
+    maintainers = { '@jamieshorten' },
+    tier = 3,
+  },
   commonlisp = {
     install_info = {
       revision = '32323509b3d9fe96607d151c2da2c9009eb13a2f',
